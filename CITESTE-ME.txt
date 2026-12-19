@@ -1,0 +1,8 @@
+BMW TempMon beta 2
+
+1. Creeaza un repo nou pe GitHub (ex: bmw-tempmon).
+2. Add file > Upload files: trage TOT ce e in acest folder (App, Shared, Widget, project.yml, build.yml, .github daca apare) si da Commit changes.
+3. Daca folderul .github nu s-a incarcat: deschide fisierul build.yml din repo, apasa creionul (Edit),
+   in campul cu numele fisierului pune cursorul la inceput si scrie:  .github/workflows/
+   astfel incat sa citeasca  .github/workflows/build.yml  si apasa Commit changes.
+4. Actions > Build IPA (porneste singur). Cand e bifa verde: descarca BmwTempMon-ipa, dezarhiveaza, instaleaza BmwTempMon.ipa cu Sideloadly.
